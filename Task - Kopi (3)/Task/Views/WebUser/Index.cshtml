@@ -1,0 +1,44 @@
+﻿@model List<Pictures>
+
+<h4>Hello @ViewBag.Name</h4>
+<h1>Your Pictures</h1>
+
+<a asp-controller="WebUser" asp-action="Create" class="btn btn-primary">
+	Upload New Picture
+</a>
+
+<table class="table table-bordered table-striped">
+	<thead>
+		<tr>
+			<th>
+				Picture Name
+			</th>
+			<th></th>
+		</tr>
+	</thead>
+	<tbody>
+		@foreach(var obj in Model){
+			@if(obj.Uploader == ViewBag.Name){
+				<tr>
+					<td>
+						@obj.Name
+					</td>
+					<td>
+						<img src="~/images/@obj.ImageUrl" style="max-width: 150px" />
+					</td>
+					<td>
+						<div class="w-75 btn-group" role="group">
+							<a asp-controller="WebUser" asp-action="Edit" asp-route-id="@obj.Id" class="btn btn-primary mx-2">
+								Edit
+							</a>
+							<a asp-controller="WebUser" asp-action="Delete" asp-route-id="@obj.Id" class="btn btn-danger mx-2">
+								Delete
+							</a>
+						</div>
+					</td>
+				</tr>
+			}
+		}
+	</tbody>
+</table>
+

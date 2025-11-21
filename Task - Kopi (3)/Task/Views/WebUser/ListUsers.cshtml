@@ -1,0 +1,37 @@
+﻿@model IEnumerable<UserAccount>
+
+@{
+    ViewData["Title"] = "ListUsers";
+}
+
+<h1>Users</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.UserName)
+            </th>
+            <th>
+                Pictures
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.UserName)
+            </td>
+            @foreach (var picture in ViewBag.Pictures) {
+                if (picture.Uploader == item.UserName) {
+                    <td>
+                        <img src="~/images/@picture.ImageUrl" style="max-width: 150px" />
+                    </td>
+                }
+            }
+        </tr>
+}
+    </tbody>
+</table>

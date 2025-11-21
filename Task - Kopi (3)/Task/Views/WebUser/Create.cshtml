@@ -1,0 +1,37 @@
+﻿@model Pictures
+
+<form method="post" enctype="multipart/form-data">
+	<div class="border p-3 mt-4">
+		<div class="row pb-2">
+			<h2 class="text-primary">Upload a Picture</h2>
+			<hr/>
+		</div>
+		@*<div asp-validation-summary="ModelOnly"></div>*@
+		<div class="mb-3">
+			<label asp-for="Name">Give Picture a Name</label>
+			<input asp-for="Name" class="form-control"/> 
+			<span asp-validation-for="Name"></span>
+		</div>
+		<div class="mb-3">
+			<label asp-for="FrontImage">Choose Picture</label>
+			<div class="custom-file">
+				<input asp-for="FrontImage" class="form-control" id="FlFrontImage" 
+					onchange="document.getElementById('FrontImagePreview').src = window.URL.createObjectURL(this.files[0])"/>
+				<label for="FlFrontImage">Choose File</label>
+			</div>
+			<span asp-validation-for="Name"></span>
+			<img id="FrontImagePreview" src="" alt="Logo Image" width="150" 
+				height="150" style="border: 1px; margin-top: 20px; margin-left: 120px;"/>
+		</div>
+		<button type="submit" class="btn btn-primary" style="width:150px">Upload</button>
+		 <a asp-controller="WebUser" asp-action="Index" class="btn btn-secondary" style="width:150px"> 
+			 Back
+		 </a>
+	</div>
+</form> 
+
+@section Scripts{
+	@{
+		<partial name="_ValidationScriptsPartial"/>
+	}
+}

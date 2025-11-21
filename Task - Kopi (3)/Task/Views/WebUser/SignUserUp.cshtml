@@ -1,0 +1,41 @@
+﻿@model SignUpViewModel
+
+@{
+    ViewData["Title"] = "SignUserUp";
+}
+
+<h1>Sign Up</h1>
+
+<hr />
+<div id="error"></div>
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="SignUserUp" id="signUpForm">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            @if (ViewBag.Message != null){
+                <div class="form-group" style="color:forestgreen;">@ViewBag.Message</div>
+            }
+            <div class="form-group">
+                <label asp-for="UserName" class="control-label"></label>
+                <input asp-for="UserName" class="form-control" id="signUpUserName"/>
+                <span asp-validation-for="UserName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Password" class="control-label"></label>
+                <input asp-for="Password" class="form-control" id="signUpPassword"/>
+                <span asp-validation-for="Password" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Sign Up" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    If already have an account: <a asp-action="LogUserIn">Log in here</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

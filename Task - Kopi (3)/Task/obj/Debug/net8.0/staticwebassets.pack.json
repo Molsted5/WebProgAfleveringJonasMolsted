@@ -1,0 +1,309 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Task.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Task.9r45j7k1fj.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\020f4f61-afe1-45a9-83e5-caa04766eb3a_crungrid.png",
+      "PackagePath": "staticwebassets\\images\\020f4f61-afe1-45a9-83e5-caa04766eb3a_crungrid.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\3dbc459e-0c93-4617-8cc0-4919c8cdf559_mapbymolsted.png",
+      "PackagePath": "staticwebassets\\images\\3dbc459e-0c93-4617-8cc0-4919c8cdf559_mapbymolsted.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\50abaa9e-e2b6-4652-81c4-7d03ae24b145_crungrid.png",
+      "PackagePath": "staticwebassets\\images\\50abaa9e-e2b6-4652-81c4-7d03ae24b145_crungrid.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\533ad58a-6f13-47f2-917b-08b1c1507d6f_crungrid.png",
+      "PackagePath": "staticwebassets\\images\\533ad58a-6f13-47f2-917b-08b1c1507d6f_crungrid.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\7b45bccf-41a7-4957-a32f-41b7dde98fd3_grass.png",
+      "PackagePath": "staticwebassets\\images\\7b45bccf-41a7-4957-a32f-41b7dde98fd3_grass.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\8e28bfb5-63fd-4845-88fe-9c21dba1c9f2_grass.png",
+      "PackagePath": "staticwebassets\\images\\8e28bfb5-63fd-4845-88fe-9c21dba1c9f2_grass.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\b4a60dfb-fc4d-48e6-9a7a-b2ded60fa38c_crungrid.png",
+      "PackagePath": "staticwebassets\\images\\b4a60dfb-fc4d-48e6-9a7a-b2ded60fa38c_crungrid.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\c033e790-bc09-4272-8ddc-a5d273f55846_alpha_StylizedGrass.png",
+      "PackagePath": "staticwebassets\\images\\c033e790-bc09-4272-8ddc-a5d273f55846_alpha_StylizedGrass.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\c81d0f10-c948-4bbf-9b82-ec5bae677387_gradient.png",
+      "PackagePath": "staticwebassets\\images\\c81d0f10-c948-4bbf-9b82-ec5bae677387_gradient.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\images\\f6d735ad-43d6-4f75-95f8-bcbe48308cb8_maplogo2.png",
+      "PackagePath": "staticwebassets\\images\\f6d735ad-43d6-4f75-95f8-bcbe48308cb8_maplogo2.png"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\jonas\\Desktop\\WebProgAflevering\\Task - Kopi (3)\\Task\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Task.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Task.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Task.props",
+      "PackagePath": "build\\Task.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Task.props",
+      "PackagePath": "buildMultiTargeting\\Task.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Task.props",
+      "PackagePath": "buildTransitive\\Task.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
